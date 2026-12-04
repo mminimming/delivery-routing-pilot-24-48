@@ -115,7 +115,7 @@ Compare the same policies with an explicit individual-work-time or workload-bala
 
 The experiment derives from the repository's `taito-flex-v2.1-empty` engine at commit `a98209b0d9ca9abc00163dd38e8876112ab2cf41`. The road-network source is Git blob `c8fb2ad5f7d1053fd0162f42fb12216f580009bc`; exact normalized-file and experiment-engine hashes are recorded in provenance.
 
-Road geometry: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL 1.0. See [historical model notes](../../docs/taito-model.md) for source-data preparation and background assumptions; superseded implementation descriptions there are not the specification for this pilot.
+Road geometry: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL 1.0. See [historical model notes](https://github.com/mminimming/nudge-delivery-study/blob/33f3d1a21e14801a3b6ebde03f5f387b9cbfc5e2/docs/taito-model.md) for source-data preparation and background assumptions; superseded implementation descriptions there are not the specification for this pilot.
 
 ## Repository separation — 2026-12-04
 
